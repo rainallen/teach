@@ -36,7 +36,8 @@ export default withMermaid(
     themeConfig: {
       nav: [
         { text: '首页', link: '/' },
-        { text: 'Git', link: '/git/01-from-zero-to-multi-machine-sync', activeMatch: '/git/' }
+        { text: 'Git', link: '/git/01-from-zero-to-multi-machine-sync', activeMatch: '/git/' },
+        { text: 'AI 开发', link: '/ai-dev/01-from-grilling-to-implement', activeMatch: '/ai-dev/' }
       ],
       sidebar: {
         '/git/': [
@@ -44,6 +45,14 @@ export default withMermaid(
             text: 'Git',
             items: [
               { text: '从零到多机同步 · 教学实录', link: '/git/01-from-zero-to-multi-machine-sync' }
+            ]
+          }
+        ],
+        '/ai-dev/': [
+          {
+            text: 'AI 辅助开发',
+            items: [
+              { text: '从拷问到交付 · 四件套学习笔记', link: '/ai-dev/01-from-grilling-to-implement' }
             ]
           }
         ]
