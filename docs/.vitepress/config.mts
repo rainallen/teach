@@ -38,7 +38,8 @@ export default withMermaid(
         { text: '首页', link: '/' },
         { text: 'Git', link: '/git/01-from-zero-to-multi-machine-sync', activeMatch: '/git/' },
         { text: 'AI 开发', link: '/ai-dev/01-from-grilling-to-implement', activeMatch: '/ai-dev/' },
-        { text: 'DSH', link: '/dsh/01-execution-structure', activeMatch: '/dsh/' }
+        { text: 'DSH', link: '/dsh/01-execution-structure', activeMatch: '/dsh/' },
+        { text: '游戏', link: '/game/01-clockwork-apprentice', activeMatch: '/game/' }
       ],
       sidebar: {
         '/git/': [
@@ -53,7 +54,8 @@ export default withMermaid(
           {
             text: 'AI 辅助开发',
             items: [
-              { text: '从拷问到交付 · 四件套学习笔记', link: '/ai-dev/01-from-grilling-to-implement' }
+              { text: '从拷问到交付 · 四件套学习笔记', link: '/ai-dev/01-from-grilling-to-implement' },
+              { text: '真做过一遍 · word-form 实战', link: '/ai-dev/02-word-form-practice' }
             ]
           }
         ],
@@ -62,6 +64,14 @@ export default withMermaid(
             text: 'DSH（DeepSeek Harness）',
             items: [
               { text: '执行结构 · 放 · 挪 · 拖 · 沉', link: '/dsh/01-execution-structure' }
+            ]
+          }
+        ],
+        '/game/': [
+          {
+            text: '游戏立项',
+            items: [
+              { text: '《发条学徒》· 一次 24 问的立项', link: '/game/01-clockwork-apprentice' }
             ]
           }
         ]
