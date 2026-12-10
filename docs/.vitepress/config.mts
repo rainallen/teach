@@ -37,7 +37,8 @@ export default withMermaid(
       nav: [
         { text: '首页', link: '/' },
         { text: 'Git', link: '/git/01-from-zero-to-multi-machine-sync', activeMatch: '/git/' },
-        { text: 'AI 开发', link: '/ai-dev/01-from-grilling-to-implement', activeMatch: '/ai-dev/' }
+        { text: 'AI 开发', link: '/ai-dev/01-from-grilling-to-implement', activeMatch: '/ai-dev/' },
+        { text: 'DSH', link: '/dsh/01-execution-structure', activeMatch: '/dsh/' }
       ],
       sidebar: {
         '/git/': [
@@ -53,6 +54,14 @@ export default withMermaid(
             text: 'AI 辅助开发',
             items: [
               { text: '从拷问到交付 · 四件套学习笔记', link: '/ai-dev/01-from-grilling-to-implement' }
+            ]
+          }
+        ],
+        '/dsh/': [
+          {
+            text: 'DSH（DeepSeek Harness）',
+            items: [
+              { text: '执行结构 · 放 · 挪 · 拖 · 沉', link: '/dsh/01-execution-structure' }
             ]
           }
         ]
